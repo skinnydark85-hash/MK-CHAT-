@@ -1,0 +1,8 @@
+{
+  "name": "Remix MK Chat",
+  "description": "Offline WhatsApp-style SMS chat app that works without internet data using standard SMS and airtime calls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
